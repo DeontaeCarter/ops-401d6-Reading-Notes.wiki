@@ -1,6 +1,6 @@
 # Attacking Juice Shop with Burp Suite
 
-## <u> Resources
+> ## <u> Resources
 * [What is Burp Suite?](https://www.technipages.com/what-is-burp-suite)
 ***
 
